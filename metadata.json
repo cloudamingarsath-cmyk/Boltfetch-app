@@ -1,0 +1,6 @@
+{
+  "name": "BoltFetch",
+  "description": "Fast, ad-free multi-connection Android download manager with segmented HTTP Range acceleration, pause/resume, live speed telemetry, integrity verification, and automatic crash recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
